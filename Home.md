@@ -1,0 +1,1 @@
+# Welcome to my wiki, with all the devlogs and stuff of this project
