@@ -5,4 +5,4 @@ So, you wanna get a job in any computer/coding based industry. One of the best w
 AUT! I wanna get a software development degree, and when writing in, I'll put this website to that I can show them what I can already do. Also I am in contact with a programmer, and he said maybe when I grow up I could potentially do an internship, so that. Also, just generally this is good for submitting for jobs
 
 # Requirements
-Homepage with brief intro of myself and a navbar for the other pages. There will another page for my D&D NPC generator, which will follow the same design as the referenced project. 
+Homepage with brief intro of myself and a navbar for the other pages. There will another page for my D&D NPC generator, which will follow the same design as the referenced project (Red buttons, maybe put my logo in it.) I'll add a custom font. I'll try to use contrasting colours for the whole thing, to try to make it easy to read. I'll change the font size to 18px, which is just slightly bigger than normal. Finally, I'll cite any images I use, and only use ones from wikimedia commons. 
