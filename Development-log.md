@@ -1,6 +1,11 @@
 # Dev Log
 This is where I will put updates and progress to the website
 
+## Update 0.03 - 3/03/2026
+### WIP
+
+<hr>
+
 ## Update 0.02 - 2/03/2026
 ### Additions
 - Added the image "Factbook.png"
