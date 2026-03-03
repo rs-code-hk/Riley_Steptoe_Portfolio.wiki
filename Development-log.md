@@ -1,6 +1,21 @@
 # Dev Log
 This is where I will put updates and progress to the website
 
+## Update 0.02 - 2/03/2026
+### Additions
+- Added the image "Factbook.png"
+
+### Removals
+None
+
+### Modifications
+- Added more information to the pages
+
+### Bug Fixes
+- Fixed a bug where clicking on a page in the navbar whilst on "Factbook.html" or "DDNpcGen.html" brought the user to a "Page not found" page. 
+
+<hr>
+
 ## Update 0.01 - 26/02/2026
 ### Additions
 - Added the following files: Index.html, Factbook.html, DDNPCGen.html, style.css
