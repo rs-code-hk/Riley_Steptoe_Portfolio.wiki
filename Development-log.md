@@ -2,7 +2,18 @@
 This is where I will put updates and progress to the website
 
 ## Update 0.03 - 3/03/2026
-### WIP
+### Additions
+- Added the image "Factbook2.png"
+
+### Removals
+None
+
+### Modifications
+- Added more information to "Factbook.html"
+- Modified the element placement using "style.css"
+
+### Bug Fixes
+None
 
 <hr>
 
@@ -14,7 +25,8 @@ This is where I will put updates and progress to the website
 None
 
 ### Modifications
-- Added more information to the pages
+- Added more information to the pages "Index.html" and "Factbook.html"
+- Edited the styling in "style.css"
 
 ### Bug Fixes
 - Fixed a bug where clicking on a page in the navbar whilst on "Factbook.html" or "DDNpcGen.html" brought the user to a "Page not found" page. 
