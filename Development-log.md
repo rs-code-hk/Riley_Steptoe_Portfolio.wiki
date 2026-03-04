@@ -11,6 +11,7 @@ None
 ### Modifications
 - Added more information to "Factbook.html"
 - Modified the element placement using "style.css"
+- Renamed "Factbook.png" to "Factbook1.png"
 
 ### Bug Fixes
 None
