@@ -15,7 +15,7 @@ Removed the gravity video. Twas just an excuse to listen to gravity after all.
 ### Bug Fixes
 - Fixed the issue with flexbox only being on one line. 
 
-<br>
+<hr>
 
 ## Update 0.03 - 3/03/2026
 ### Additions
