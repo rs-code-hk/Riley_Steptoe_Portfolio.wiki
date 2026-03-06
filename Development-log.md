@@ -1,6 +1,22 @@
 # Dev Log
 This is where I will put updates and progress to the website
 
+## Update 0.04 - 3/06/2026
+### Additions
+None
+
+### Removals
+Removed the gravity video. Twas just an excuse to listen to gravity after all.
+
+### Modifications
+- Added more information to "DDNPCGen.html"
+- Added more styling to "style.css"
+
+### Bug Fixes
+- Fixed the issue with flexbox only being on one line. 
+
+<br>
+
 ## Update 0.03 - 3/03/2026
 ### Additions
 - Added the image "Factbook2.png"
