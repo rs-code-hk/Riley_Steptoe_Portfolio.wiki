@@ -1,6 +1,23 @@
 # Dev Log
 This is where I will put updates and progress to the website
 
+## Update 0.05 - 3/09/2026
+### Additions
+- Added the image "DDNpcGen.png"
+- Added a background colour
+
+### Removals
+None
+
+### Modifications
+- Added more information to "DDNPCGen.html"
+- Added more styling to "style.css"
+
+### Bug Fixes
+None
+
+<hr>
+
 ## Update 0.04 - 3/06/2026
 ### Additions
 None
