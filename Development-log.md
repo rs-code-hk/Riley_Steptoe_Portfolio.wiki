@@ -1,6 +1,30 @@
 # Dev Log
 This is where I will put updates and progress to the website
 
+## Update 1.00 - 10/3/2026
+*Of Note*: This covers updates 0.051 as well.
+
+### Additions
+- Added the images "Github_Invertocat_Black_Clearspace.png" and "yt_logo.png"
+- Added a footer to the end of every page
+- Added "script.js" 
+- Added a footer to all pages
+- Added some question marks on every page, and hovering over them gives information about that thing. 
+
+### Modifications
+- Added stuff to every page.
+- Linked the Javascript file "script.js" to all html files. 
+
+### Removes
+- Had to remove the enlargement of the table rows to allow the question marks to work in that table. 
+- Removed age from said table
+- Removed my middle and last name from the name row of the table. 
+
+### Bug Fixes
+- Fixed a bug which caused the table and info display to rapidly resize or appear and disappear
+
+<hr>
+
 ## Update 0.05 - 3/09/2026
 ### Additions
 - Added the image "DDNpcGen.png"
